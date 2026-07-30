@@ -132,3 +132,14 @@ export const signout = (req, res) => {
     message: "Logged out successfully",
   });
 };
+
+export const getCurrentUser = async (req, res, next) => {
+  try {
+    res.status(200).json({
+      success: true,
+      user: req.user,
+    });
+  } catch (error) {
+    next(error);
+  }
+};

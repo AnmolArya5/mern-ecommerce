@@ -86,11 +86,12 @@ const handleSubmit = async (e) => {
 
           <Button
             type="submit"
-            className="w-full bg-blue-300 text-black"
+            className="w-full bg-gradient-to-r from-cyan-500 to-blue-500 text-white hover:bg-gradient-to-bl focus:ring-cyan-300 dark:focus:ring-cyan-800"
             disabled={loading}
           >
             {loading ? "Loading..." : "Sign In"}
           </Button>
+          
 
           {error && (
             <Alert color="failure">
