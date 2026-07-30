@@ -7,9 +7,12 @@ import SignUp from "./pages/SignUp";
 import Profile from "./pages/Profile";
 import NotFound from "./pages/NotFound";
 import ProtectedRoute from "./components/ProtectedRoute";
+import Header from "./components/Header";
 
 function App() {
   return (
+    <>
+    <Header />
     <Routes>
       <Route path="/" element={<Home />} />
 
@@ -23,6 +26,7 @@ function App() {
 
       <Route path="*" element={<NotFound />} />
     </Routes>
+  </>
   );
 }
 
